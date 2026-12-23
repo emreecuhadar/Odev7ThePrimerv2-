@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Primer v2</title>
+<style>
+  body { font-family: Georgia, serif; max-width: 34rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.5; }
+  button { font: inherit; display: block; width: 100%; margin: .4rem 0; padding: .6rem; cursor: pointer; }
+  button.secili { outline: 3px solid #2b6cb0; }
+  #ipucu { background: #fef3c7; color: #222; padding: .8rem; border-radius: .4rem; }
+  small { color: #666; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<h1>The Primer v2</h1>
+
+<section id="giris">
+  <p>Bir yazılım ekibindeki ilk günün. Sekiz karar vereceksin.</p>
+  <button data-cy="basla" disabled>Oyna</button>
+  <button data-cy="topla" disabled>Veri toplama modu (araştırma için oyna)</button>
+  <button data-cy="indir">Toplanan veriyi indir (CSV)</button>
+  <small>Veri toplama modunda yalnızca karar süren, seçim değişikliklerin ve doğru/yanlış
+  bilgisi bu tarayıcıda, rastgele bir oturum numarasıyla saklanır. Ad, e-posta ya da konum
+  toplanmaz. İstemiyorsan "Oyna"yı seç.</small>
+</section>
+
+<section id="oyun" hidden>
+  <small id="sira"></small>
+  <p id="metin" data-cy="metin"></p>
+  <p id="sayac" data-cy="sayac"></p>
+  <p id="ipucu" data-cy="ipucu" hidden></p>
+  <div id="secenekler"></div>
+  <p id="sonuc" data-cy="sonuc"></p>
+  <button data-cy="onayla" id="onayla">Onayla</button>
+  <button data-cy="devam" id="devam" hidden>Devam</button>
+</section>
+
+<section id="son" data-cy="son" hidden></section>
+
+<p><small>Model olasılığı: <span data-cy="p">-</span></small></p>
+
+<script src="https://cdn.jsdelivr.net/npm/onnxruntime-web@1.20.1/dist/ort.min.js"></script>
+<script src="hikaye.js"></script>
+<script src="oyun.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "surum": "2.0",
+  "ozellikler": [
+    "sahne_zorlugu",
+    "karar_suresi_sn",
+    "karar_degistirme_sayisi",
+    "onceki_yanlis_sayisi",
+    "ipucu_sayisi"
+  ],
+  "siniflar": [
+    0,
+    1
+  ],
+  "girdi_adi": "X",
+  "olasilik_ciktisi": "probabilities",
+  "esik": 0.5,
+  "tohum": 42,
+  "veri": {
+    "gercek": 0,
+    "sentetik": 1600
+  },
+  "metrikler": {
+    "test_auc": 0.7932,
+    "test_dogruluk": 0.745,
+    "min_auc": 0.7,
+    "taban_dogruluk": 0.68
+  }
+}
